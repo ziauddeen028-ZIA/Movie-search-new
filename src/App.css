@@ -1,0 +1,184 @@
+body {
+  background-color: rgb(12, 12, 54);
+  min-height: 100vh;
+  height: auto;
+
+}
+
+
+/* ===== Navbar ===== */
+nav {
+  background-color: blue;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  color: white;
+}
+
+.right {
+  display: flex;
+  gap: 1rem;
+}
+
+.hamburger {
+  display: none;
+}
+
+
+/* ===== Hero ===== */
+.second-line {
+  color: rgb(46, 89, 218);
+}
+
+p {
+  margin-bottom: 0.6rem;
+}
+
+.search {
+  color: rgb(150, 143, 143);
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  padding: 4px;
+  padding-left: 1rem;
+  width: 600px;
+  margin: 0 auto;
+}
+
+.search input {
+  flex: 1;
+  background-color: white;
+  border: none;
+  outline: none;
+  color: black;
+  padding-left: 0.5rem;
+}
+
+.search button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: rgb(46, 89, 218);
+}
+
+.search button:hover {
+  background-color: rgb(30, 60, 152);
+
+}
+
+/* ===== Movie Card ===== */
+.card {
+  background-color: rgb(25, 25, 69);
+  height: 300px;
+  width: 250px;
+  border: 1px solid rgb(122, 120, 120);
+  border-radius: 10px;
+  text-align: start;
+
+}
+
+.card img {
+  height: 70%;
+  width: 100%;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+
+}
+
+.card h2 {
+  padding-left: 0.3rem;
+}
+
+.card p {
+  color: white;
+}
+
+.last {
+  display: flex;
+  justify-content: start;
+  gap: 10px;
+  padding-left: 0.3rem;
+}
+
+.last p {
+  border: 1px solid rgb(122, 120, 120);
+  padding: 0.3rem;
+}
+
+/* ===== Movie Grid ===== */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 1rem;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* ===== Loader ===== */
+
+/* ===== Error ===== */
+
+/* ===== Footer ===== */
+
+/* ===== Responsive ===== */
+@media (max-width:768px) {
+
+  /* ===== Navbar ===== */
+  nav {
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+    color: white;
+  }
+
+  .right {
+    display: none;
+    gap: 1rem;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  /* ===== Hero ===== */
+  p {
+    margin-bottom: 0.6rem;
+  }
+
+  .search {
+    padding: 2px;
+    width: 80%;
+    padding-left: 1rem;
+
+  }
+
+  /* ===== MovieCard ===== */
+
+  .card {
+    background-color: rgb(25, 25, 69);
+    height: 250px;
+    width: 180px;
+    border: 1px solid rgb(122, 120, 120);
+    border-radius: 10px;
+    text-align: start;
+
+  }
+
+  /* ===== MovieGrid ===== */
+
+  .movie-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 1rem;
+    justify-content: center;
+    gap: 10px;
+  }
+
+
+
+
+}
